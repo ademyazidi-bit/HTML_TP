@@ -1,0 +1,47 @@
+.background{
+    background-image: url("images/bg.jpg");
+}
+.bloc1{
+    width: 1177px;
+    height: 200px;
+}
+.titre1{
+    text-align: center;
+    font-size: 50px;
+    color: white;
+    font-weight: bold;
+}
+.blox2{
+    width:  1177px;
+    height: 443px;
+    
+}
+.bloc3{
+    height: 200px;
+    width: 1177px;
+    
+}
+.titre2{
+    text-align: center;
+    font-size: 22px;
+    color: black;
+    font-weight: bold;
+    background-color: white;
+}
+.maquette{
+    color :gray;
+    text-align: justify;
+    font-size: 18px;
+    background-color: white;
+}
+.bloc4{
+    width: 1177px;
+    height: 100px;
+    background-color: #1B171B;
+}
+.titre3{
+    text-align: center;
+    font-size: 22px;
+    color: white;
+    font-weight: 22px;
+}
