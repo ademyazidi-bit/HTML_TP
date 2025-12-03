@@ -1,0 +1,6 @@
+alert("bienvenue sur ma page ")
+let nom = prompt("donnez nom")
+let ok = confirm("voulez voius afficher votre nom ?")
+console.log(ok)
+if (ok)
+    console.log('bonjpour {nom}')

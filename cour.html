@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function resumer() {
+            var nom = document.getElementById("nom").value;
+            var prenom = document.getElementById("Prenom").value;
+            var age = document.getElementById("Age").value;
+            if(nom == "") alert("attention , remplir le champ nom ")
+            if(prenom == "") alert("attention , remplir le champ prenom ")
+            if(Age == "") alert("attention , remplir le champ Age ")
+
+            var profession = "";
+            if (document.getElementById("enseignant").checked)
+                profession = "Enseignant";
+            if (document.getElementById("etudiant").checked)
+                profession = "Etudiant";
+
+            var hobbies = "";
+            if (document.getElementById("Sport").checked)
+                hobbies += " Sport";
+            if (document.getElementById("Gaming").checked)
+                hobbies += " Gaming";
+            if (document.getElementById("Voyage").checked)
+                hobbies += " Voyage";
+
+            var ville = document.getElementById("ville").value;
+
+            var phrase = "Monsieur " + prenom + " " + nom + ", " + age + " ans. ";
+            phrase += "Sa profession est " + profession + ". ";
+            if (hobbies != "") phrase += "Liste de loisirs:" + hobbies + ". ";
+            phrase += "Ville: " + ville + ".";
+
+            document.getElementById("Resume").value = phrase;
+        }
+    </script>
+</head>
+<body>
+    <form>
+        <label>Nom</label><input type="text" id="nom" required/>
+        <br/>
+        <label>Prénom</label><input type="text" id="Prenom" required/>
+        <br/>
+        <label>Âge</label><input type="text" id="Age" required/>
+        <br/>
+        <label>Profession</label>
+        <input type="radio" name="profession" id="enseignant"/> Enseignant
+        <input type="radio" name="profession" id="etudiant"/> Etudiant
+        <br/>
+        <label>Hobbies</label>
+        <input type="checkbox" id="Sport"/> Sport
+        <input type="checkbox" id="Gaming"/> Gaming
+        <input type="checkbox" id="Voyage"/> Voyage
+        <br/>
+        <label>Ville</label>
+        <select id="ville">
+            <option value="Tunis">Tunis</option>
+            <option value="Bizerte">Bizerte</option>
+            <option value="Sousse">Sousse</option>
+        </select>
+        <br/>
+        <input onclick="resumer()" type="button" value="Afficher"/>
+        <input type="reset" value="Annuler"/>
+        <br/>
+        <label>Résumé</label>
+        <textarea id="Resume"></textarea>
+    </form>
+</body>
+</html>

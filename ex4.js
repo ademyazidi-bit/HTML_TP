@@ -6,7 +6,7 @@ if(!isNaN(age))
 else if (age <1 || age >120 )
     alert("veillez saisir un age valide !")
 else {
-    if(age >= && age <= 6)
+    if(age >= 1&& age <= 6)
         alert("vous etes jeune enfant ")
     else if (age >=7 && age <=11)
         alert("vous etes un enfant qui a atteint l'age de la raison")

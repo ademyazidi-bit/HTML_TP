@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP2 JavaScript - Exercice 1</title>
+</head>
+<body>
+    <h2>Formul  aire</h2>
+    
+    <div>
+        <label>Nom</label>
+        <input type="text" id="nom" value="thirion">
+    </div>
+    <br>
+    
+    <div>
+        <label>Prénom</label>
+        <input type="text" id="prenom" value="eric">
+    </div>
+    <br>
+    
+    <div>
+        <label>Sexe</label>
+        <input type="radio" name="sexe" value="H" checked> H
+        <input type="radio" name="sexe" value="F"> F
+    </div>
+    <br>
+    
+    <div>
+        <input type="checkbox" id="sansEmploi">
+        <label for="sansEmploi">Sans emploi</label>
+    </div>
+    <br>
+    
+    <div>
+        <label>Date de naissance</label>
+        <input type="number" id="jour" value="6" min="1" max="31" style="width: 60px;">
+        <input type="number" id="mois" value="6" min="1" max="12" style="width: 60px;">
+        <input type="number" id="annee" value="61" min="0" max="99" style="width: 60px;">
+    </div>
+    <br>
+    
+    <div>
+        <label>Lieu de naissance</label>
+        <select id="lieu">
+            <option value="COLMAR">Colmar</option>
+            <option value="PARIS">Paris</option>
+            <option value="LYON">Lyon</option>
+            <option value="MARSEILLE">Marseille</option>
+        </select>
+    </div>
+    <br>
+    
+    <button onclick="genererPhrase()">Phrase</button>
+    <br><br>
+    
+    <div id="resultat"></div>
+    
+    <script src="scriptTp2Ex1.js"></script>
+</body>
+</html>
